@@ -1,13 +1,13 @@
-# n8n-nodes-dachflow
+# n8n-nodes-buchpilot
 
 > n8n Community Nodes fuer **sevDesk** und **Lexoffice** — die beliebtesten Buchhaltungstools im DACH-Raum.
 
-[![npm version](https://img.shields.io/npm/v/n8n-nodes-dachflow.svg)](https://www.npmjs.com/package/n8n-nodes-dachflow)
+[![npm version](https://img.shields.io/npm/v/n8n-nodes-buchpilot.svg)](https://www.npmjs.com/package/n8n-nodes-buchpilot)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## Was ist das?
 
-DACHflow bringt **sevDesk** und **Lexoffice** als native Nodes in n8n. Damit kannst du deine DACH-Buchhaltung direkt in n8n-Workflows automatisieren — ohne Custom HTTP Requests.
+BuchPilot bringt **sevDesk** und **Lexoffice** als native Nodes in n8n. Damit kannst du deine DACH-Buchhaltung direkt in n8n-Workflows automatisieren — ohne Custom HTTP Requests.
 
 ## Features
 
@@ -43,14 +43,14 @@ DACHflow bringt **sevDesk** und **Lexoffice** als native Nodes in n8n. Damit kan
 
 1. Gehe zu **Settings > Community Nodes**
 2. Klicke **Install a community node**
-3. Gib ein: `n8n-nodes-dachflow`
+3. Gib ein: `n8n-nodes-buchpilot`
 4. Klicke **Install**
 
 ### Manuell
 
 ```bash
 cd ~/.n8n/nodes
-npm install n8n-nodes-dachflow
+npm install n8n-nodes-buchpilot
 ```
 
 ### Docker
@@ -58,7 +58,7 @@ npm install n8n-nodes-dachflow
 Wenn du n8n per Docker betreibst, fuege das Paket in deinem Dockerfile hinzu:
 
 ```dockerfile
-RUN cd /usr/local/lib/node_modules/n8n && npm install n8n-nodes-dachflow
+RUN cd /usr/local/lib/node_modules/n8n && npm install n8n-nodes-buchpilot
 ```
 
 Oder ueber die Umgebungsvariable:
@@ -66,7 +66,7 @@ Oder ueber die Umgebungsvariable:
 ```yaml
 # docker-compose.yml
 environment:
-  - N8N_COMMUNITY_PACKAGES=n8n-nodes-dachflow
+  - N8N_COMMUNITY_PACKAGES=n8n-nodes-buchpilot
 ```
 
 ## Konfiguration
@@ -152,7 +152,7 @@ environment:
 
 ## Fertige Workflow-Bundles
 
-Du willst direkt loslegen? Das **DACHflow Rechnungs-Bundle** enthaelt 3 fertige Workflows:
+Du willst direkt loslegen? Das **BuchPilot-Rechnungs-Bundle** enthaelt 3 fertige Workflows:
 
 - Kontakt-Sync (sevDesk -> Lexoffice)
 - Rechnungs-Buchung (sevDesk -> Lexoffice Beleg)
@@ -176,7 +176,7 @@ Du willst direkt loslegen? Das **DACHflow Rechnungs-Bundle** enthaelt 3 fertige 
 ### Lexoffice Rate-Limit (429 Too Many Requests)
 
 - Lexoffice erlaubt max. 2 Requests pro Sekunde
-- Die DACHflow Nodes haben einen eingebauten Rate-Limiter
+- Die BuchPilot Nodes haben einen eingebauten Rate-Limiter
 - Bei sehr vielen gleichzeitigen Operationen kann es trotzdem zu Verzoegerungen kommen
 - Tipp: Verwende den **Wait**-Node zwischen Batch-Operationen
 
@@ -203,4 +203,4 @@ MIT — Frei nutzbar, auch kommerziell.
 
 ## Autor
 
-**MaKri** — [GitHub](https://github.com/markheinsohn-ctrl/n8n-nodes-dachflow)
+**MaKri** — [GitHub](https://github.com/makririch/n8n-nodes-buchpilot)

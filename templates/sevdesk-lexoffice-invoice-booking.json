@@ -1,14 +1,14 @@
 {
   "meta": {
-    "instanceId": "dachflow-template",
-    "templateId": "dachflow-invoice-booking-v1"
+    "instanceId": "buchpilot-template",
+    "templateId": "buchpilot-invoice-booking-v1"
   },
-  "name": "DACHflow: Rechnungs-Buchung (sevDesk → Lexoffice Beleg)",
+  "name": "BuchPilot: Rechnungs-Buchung (sevDesk → Lexoffice Beleg)",
   "nodes": [
     {
       "id": "trigger-1",
       "name": "Neue sevDesk Rechnung",
-      "type": "n8n-nodes-dachflow.sevDeskTrigger",
+      "type": "n8n-nodes-buchpilot.sevDeskTrigger",
       "typeVersion": 1,
       "position": [240, 300],
       "parameters": {
@@ -24,7 +24,7 @@
     {
       "id": "get-invoice",
       "name": "Rechnungsdaten laden",
-      "type": "n8n-nodes-dachflow.sevDesk",
+      "type": "n8n-nodes-buchpilot.sevDesk",
       "typeVersion": 1,
       "position": [460, 300],
       "parameters": {
@@ -94,7 +94,7 @@
     {
       "id": "lexoffice-voucher",
       "name": "Lexoffice: Beleg buchen",
-      "type": "n8n-nodes-dachflow.lexoffice",
+      "type": "n8n-nodes-buchpilot.lexoffice",
       "typeVersion": 1,
       "position": [900, 300],
       "parameters": {
@@ -154,7 +154,7 @@
   "staticData": null,
   "tags": [
     {
-      "name": "DACHflow"
+      "name": "BuchPilot"
     }
   ]
 }

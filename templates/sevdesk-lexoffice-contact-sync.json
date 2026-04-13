@@ -1,14 +1,14 @@
 {
   "meta": {
-    "instanceId": "dachflow-template",
-    "templateId": "dachflow-contact-sync-v1"
+    "instanceId": "buchpilot-template",
+    "templateId": "buchpilot-contact-sync-v1"
   },
-  "name": "DACHflow: Kontakt-Sync (sevDesk → Lexoffice)",
+  "name": "BuchPilot: Kontakt-Sync (sevDesk → Lexoffice)",
   "nodes": [
     {
       "id": "trigger-1",
       "name": "Neuer sevDesk Kontakt",
-      "type": "n8n-nodes-dachflow.sevDeskTrigger",
+      "type": "n8n-nodes-buchpilot.sevDeskTrigger",
       "typeVersion": 1,
       "position": [240, 300],
       "parameters": {
@@ -125,7 +125,7 @@
     {
       "id": "lexoffice-firma",
       "name": "Lexoffice: Firma anlegen",
-      "type": "n8n-nodes-dachflow.lexoffice",
+      "type": "n8n-nodes-buchpilot.lexoffice",
       "typeVersion": 1,
       "position": [900, 200],
       "parameters": {
@@ -145,7 +145,7 @@
     {
       "id": "lexoffice-person",
       "name": "Lexoffice: Person anlegen",
-      "type": "n8n-nodes-dachflow.lexoffice",
+      "type": "n8n-nodes-buchpilot.lexoffice",
       "typeVersion": 1,
       "position": [900, 400],
       "parameters": {
@@ -222,7 +222,7 @@
   "staticData": null,
   "tags": [
     {
-      "name": "DACHflow"
+      "name": "BuchPilot"
     }
   ]
 }

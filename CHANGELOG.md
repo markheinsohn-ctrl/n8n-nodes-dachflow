@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 Versioning: [Semantic Versioning](https://semver.org/)
 
+## [0.1.2] - 2026-04-07 10:00
+
+### Changed
+- GitHub-Repository-URL: markheinsohn-ctrl → makririch
+
+## [0.1.1] - 2026-03-19 12:00
+
+### Changed
+- README: Installation, Konfiguration und Beispiele ergänzt
+
 ## [0.1.0] - 2026-03-18 10:00
 
 ### Added

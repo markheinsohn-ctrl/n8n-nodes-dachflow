@@ -1,9 +1,9 @@
 {
   "meta": {
-    "instanceId": "dachflow-template",
-    "templateId": "dachflow-weekly-report-v1"
+    "instanceId": "buchpilot-template",
+    "templateId": "buchpilot-weekly-report-v1"
   },
-  "name": "DACHflow: Woechentlicher Rechnungs-Report",
+  "name": "BuchPilot: Woechentlicher Rechnungs-Report",
   "nodes": [
     {
       "id": "schedule-1",
@@ -25,7 +25,7 @@
     {
       "id": "get-invoices",
       "name": "Offene Rechnungen laden",
-      "type": "n8n-nodes-dachflow.sevDesk",
+      "type": "n8n-nodes-buchpilot.sevDesk",
       "typeVersion": 1,
       "position": [460, 300],
       "parameters": {
@@ -137,7 +137,7 @@
             {
               "id": "assign-mail-2",
               "name": "body",
-              "value": "={{ 'Hallo,\\n\\nfolgende Rechnungen sind faellig:\\n\\n' + ($json.rechnungen || []).map(r => '- ' + r.rechnungsnummer + ': ' + r.betrag_brutto + ' (faellig seit ' + r.faellig_seit + ')').join('\\n') + '\\n\\nAnzahl faelliger Rechnungen: ' + ($json.rechnungen || []).length + '\\n\\nDieser Report wurde automatisch von DACHflow erstellt.' }}",
+              "value": "={{ 'Hallo,\\n\\nfolgende Rechnungen sind faellig:\\n\\n' + ($json.rechnungen || []).map(r => '- ' + r.rechnungsnummer + ': ' + r.betrag_brutto + ' (faellig seit ' + r.faellig_seit + ')').join('\\n') + '\\n\\nAnzahl faelliger Rechnungen: ' + ($json.rechnungen || []).length + '\\n\\nDieser Report wurde automatisch von BuchPilot erstellt.' }}",
               "type": "string"
             }
           ]
@@ -254,7 +254,7 @@
   "staticData": null,
   "tags": [
     {
-      "name": "DACHflow"
+      "name": "BuchPilot"
     }
   ]
 }
